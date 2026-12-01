@@ -9,16 +9,16 @@
 | prez | 4 (work in progress) | nice!nano v2 |
 | the-pipe | 64 (work in progress, not built) | nice!nano v2 |
 
-## Layout
+## Base keymap
 
-QWERTY with home row mods (Ctrl, Gui, Alt on S, D, F) and four layers: base, symbols, numbers and navigation. The thumbs hold the layer keys, and a few combos cover tmux, workspaces and deleting words or lines.
+The layout every board starts from: QWERTY with home row mods (Ctrl, Gui, Alt on S, D, F), three thumb keys a side, and four layers (base, symbols, numbers, navigation). Combos cover tmux and deleting a word or line.
 
-### Zeus
+![Base keymap](keymap-drawer/base.svg)
 
-![Zeus keymap](keymap-drawer/zeus.svg)
+Drawn with [keymap-drawer](https://github.com/caksoylar/keymap-drawer) from `keymap-drawer/base.yaml`.
 
-### f-dactyl
+## How each board differs
 
-![f-dactyl keymap](keymap-drawer/f_dactyl.svg)
+**Zeus** is the base keymap, except the numbers layer has Bootloader and Bluetooth clear on the left column (instead of Backspace and Enter). It's the fussier board and needs resetting more often.
 
-Diagrams drawn with [keymap-drawer](https://github.com/caksoylar/keymap-drawer) from the keymaps in `boards/shields/`.
+**f-dactyl** is the base keymap plus two extra thumb keys a side, which hold Bootloader and Bluetooth clear on the symbols and numbers layers.

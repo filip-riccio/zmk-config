@@ -1,0 +1,212 @@
+layout:
+  ortho_layout:
+    split: true
+    rows: 3
+    columns: 5
+    thumbs: 3
+layers:
+  BASE:
+  - - t: Q
+      h: TAB
+    - W
+    - E
+    - R
+    - T
+    - Y
+    - U
+    - I
+    - O
+    - P
+  - - A
+    - t: S
+      h: LCTRL
+    - t: D
+      h: LGUI
+    - t: F
+      h: LALT
+    - G
+    - H
+    - J
+    - K
+    - L
+    - t: ;
+      h: ':'
+  - - Z
+    - X
+    - C
+    - V
+    - B
+    - N
+    - M
+    - ','
+    - .
+    - t: /
+      h: '?'
+  - - t: ESC
+      h: NAV
+    - t: SPACE
+      h: NUM
+    - t: SHIFT
+      h: 2× BRACK
+    - BSPC
+    - RET
+    - BRACK
+  BRACK:
+  - - '~'
+    - '!'
+    - '@'
+    - '#'
+    - '"'
+    - +
+    - '='
+    - (
+    - )
+    - \
+  - - _
+    - $
+    - '%'
+    - ^
+    - ''''
+    - <
+    - '>'
+    - '{'
+    - '}'
+    - '-'
+  - - '~'
+    - '&'
+    - '*'
+    - '?'
+    - '`'
+    - '-'
+    - /
+    - '['
+    - ']'
+    - '|'
+  - - NUM
+    - ''
+    - ''
+    - BSPC
+    - RET
+    - type: held
+  NUM:
+  - - SPACE
+    - '1'
+    - '2'
+    - '3'
+    - .
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+  - - BSPC
+    - '4'
+    - '5'
+    - '6'
+    - '0'
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+  - - RET
+    - '7'
+    - '8'
+    - '9'
+    - '-'
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+  - - NUM
+    - t: SPACE
+      type: held
+    - LCMD
+    - BSPC
+    - RET
+    - t: ▽
+      type: trans
+  NAV:
+  - - F4
+    - F5
+    - F6
+    - F7
+    - Gui+T
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - HOME
+    - END
+    - t: ▽
+      type: trans
+  - - Gui+A
+    - F1
+    - F2
+    - F3
+    - Gui+SPACE
+    - LEFT
+    - DOWN
+    - UP
+    - RIGHT
+    - t: ▽
+      type: trans
+  - - Gui+Z
+    - Gui+X
+    - Gui+C
+    - Gui+V
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+    - t: ▽
+      type: trans
+  - - type: held
+    - SPACE
+    - t: ESC
+      h: LSHFT
+    - t: BSPC
+      h: LCTRL
+    - RET
+    - NUM
+combos:
+- p:
+  - 11
+  - 30
+  k: Ctl+N
+  l:
+  - BASE
+- p:
+  - 1
+  - 33
+  k: Ctl+BSPC
+  l:
+  - BASE
+- p:
+  - 3
+  - 33
+  k: Gui+BSPC
+  l:
+  - BASE
