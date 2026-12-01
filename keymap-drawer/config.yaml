@@ -1,0 +1,11 @@
+parse_config:
+  raw_binding_map:
+    "&td0": {t: SHIFT, h: "2× BRACK"}
+    "&bootloader": BOOT
+  trim_layer_combos: true
+draw_config:
+  dark_mode: auto
+  key_h: 56
+  key_w: 60
+  separate_combo_diagrams: true
+  combo_diagrams_scale: 2
